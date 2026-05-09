@@ -1,0 +1,20 @@
+Sistema de turnos para consultorio médico
+
+
+Tiene que poder:
+
+-Crear un turno (paciente, médico, fecha, hora)
+-Listar todos los turnos
+-Cancelar un turno por id
+-Ver los turnos de un médico específico
+
+Lo que tenés que entregar:
+
+-Estructura de carpetas completa
+-turnos.json con al menos 3 turnos de ejemplo
+-Service con las funciones
+-Router con las 4 rutas HTTP
+-Middleware de logger
+-ErrorHandler global
+-.env con el puerto
+-Todo subido a GitHub
